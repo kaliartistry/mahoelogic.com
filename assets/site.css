@@ -167,3 +167,42 @@ a:hover { text-decoration-thickness: 2px; }
   .footer-contact { margin-left: 0; }
   .community-block { padding-left: 20px; }
 }
+
+/* Product artwork and responsive accessibility polish. */
+.card-title {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 40px;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.brand-card-logo { display: block; height: 36px; width: auto; max-width: 100%; object-fit: contain; flex: 0 0 auto; }
+.card-title span { min-width: 0; }
+.card-title-lockup .brand-card-logo { flex-shrink: 1; }
+.hero-grid > *, .block, .community-block, .footer-inner > *, .header-inner > * { min-width: 0; }
+.home-companies { padding-top: 56px; }
+.hero { padding: 72px 0 64px; }
+.link-row a:not(.btn), .article .back a, .article .visit a, .article a[href^="mailto:"] {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+.btn { max-width: 100%; white-space: normal; overflow-wrap: anywhere; }
+.main-contact { display: inline-block; min-height: 48px; }
+.main-contact.arrow::after { margin-left: .35em; }
+.band-dark .main-contact { border: 1px solid #fff; }
+.band-dark .main-contact:focus-visible { outline-color: #fff; }
+.band-dark .main-contact:hover { color: #fff; }
+.footer-contact a { max-width: 100%; overflow-wrap: anywhere; display: inline-block; padding-block: 8px; }
+.nav-mobile ul { max-width: calc(100vw - 44px); min-width: min(220px, calc(100vw - 44px)); }
+@media (max-width: 759px) {
+  .hero { padding: 36px 0 40px; }
+  .hero-grid { gap: 20px; }
+  .home-companies { padding-top: 40px; }
+  .card-title { gap: 10px; }
+  .nav-mobile summary { max-width: 100%; overflow-wrap: anywhere; }
+  .header-inner { flex-wrap: wrap; }
+}
