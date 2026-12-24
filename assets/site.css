@@ -206,3 +206,27 @@ a:hover { text-decoration-thickness: 2px; }
   .nav-mobile summary { max-width: 100%; overflow-wrap: anywhere; }
   .header-inner { flex-wrap: wrap; }
 }
+
+/* Iris rendered review: balance card bodies and keep the CTA arrow with its word. */
+.dark-contact .contact-tail { white-space: nowrap; }
+.dark-contact .contact-tail::after { content: " \2192"; margin-left: .25em; }
+.brand-card-logo[src$="kali-love-stories-776.png"],
+.brand-card-logo[src$="jammin-patties.png"] { height: 40px; }
+@media (min-width: 1024px) {
+  .company-grid .block:nth-child(n+4) .card-title { min-height: 65px; align-items: flex-start; }
+}
+@media (min-width: 760px) and (max-width: 1023px) {
+  .company-grid .block:nth-child(n+3) .card-title { min-height: 65px; align-items: flex-start; }
+}
+@media (max-width: 759px) {
+  .dark-contact { padding-inline: 12px; }
+  .community-title { font-size: clamp(28px, 8vw, 36px); }
+}
+@media (min-width: 1024px) and (max-width: 1080px) {
+  /* At the narrow three-column breakpoint, the longer title takes three lines. */
+  .company-grid .block:nth-child(n+4) .card-title { min-height: 97.5px; }
+}
+@media (min-width: 760px) and (max-width: 820px) {
+  /* Compact the unchanged desktop nav only where its last item would overflow. */
+  .nav-desktop ul { gap: 18px; }
+}
