@@ -230,3 +230,8 @@ a:hover { text-decoration-thickness: 2px; }
   /* Compact the unchanged desktop nav only where its last item would overflow. */
   .nav-desktop ul { gap: 18px; }
 }
+
+/* Keep the name-only JBA card and ShipSafe lockup aligned in their shared row. */
+@media (min-width: 760px) and (max-width: 968px) {
+  .grid-client-work > .block:nth-child(-n+2) .card-title { min-height: 65px; }
+}
