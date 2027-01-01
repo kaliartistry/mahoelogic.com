@@ -231,8 +231,11 @@ a:hover { text-decoration-thickness: 2px; }
   .nav-desktop ul { gap: 18px; }
 }
 
-/* Keep the name-only JBA card and ShipSafe lockup aligned in their shared row. */
-@media (min-width: 760px) and (max-width: 968px) {
+/* Keep the JBA card and ShipSafe lockup aligned in their shared row. */
+@media (min-width: 760px) and (max-width: 793px) {
+  .grid-client-work > .block:nth-child(-n+2) .card-title { min-height: 97.5px; }
+}
+@media (min-width: 794px) and (max-width: 1077px) {
   .grid-client-work > .block:nth-child(-n+2) .card-title { min-height: 65px; }
 }
 
