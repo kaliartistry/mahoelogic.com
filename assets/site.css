@@ -51,7 +51,7 @@ a:hover { text-decoration-thickness: 2px; }
 .site-header { background: var(--paper); border-bottom: 1px solid var(--line); }
 .header-inner { display: flex; align-items: center; justify-content: space-between; gap: 32px; min-height: 96px; }
 .brand { display: inline-flex; align-items: center; text-decoration: none; padding: 8px 0; }
-.brand img { width: 180px; }
+.brand img { width: 240px; height: auto; }
 .nav-desktop ul { list-style: none; display: flex; gap: 30px; margin: 0; padding: 0; }
 .nav-desktop a, .nav-mobile a { font-weight: 500; font-size: 16px; color: var(--ink); text-decoration: none; display: inline-flex; align-items: center; min-height: 44px; }
 .nav-desktop a:hover, .nav-mobile a:hover { color: var(--blue); }
@@ -145,7 +145,7 @@ a:hover { text-decoration-thickness: 2px; }
   body { font-size: 17px; line-height: 1.6; }
   .wrap { padding-left: 22px; padding-right: 22px; }
   .header-inner { min-height: 76px; gap: 16px; }
-  .brand img { width: 140px; }
+  .brand img { width: 180px; }
   .nav-desktop { display: none; }
   .nav-mobile { display: block; }
   h1 { font-size: 36px; line-height: 1.2; }
@@ -229,4 +229,14 @@ a:hover { text-decoration-thickness: 2px; }
 @media (min-width: 760px) and (max-width: 820px) {
   /* Compact the unchanged desktop nav only where its last item would overflow. */
   .nav-desktop ul { gap: 18px; }
+}
+
+/* Keep the name-only JBA card and ShipSafe lockup aligned in their shared row. */
+@media (min-width: 760px) and (max-width: 968px) {
+  .grid-client-work > .block:nth-child(-n+2) .card-title { min-height: 65px; }
+}
+
+/* Keep tablet navigation on one line with the larger header logo. */
+@media (min-width: 760px) and (max-width: 991px) {
+  .brand img { width: 180px; }
 }
